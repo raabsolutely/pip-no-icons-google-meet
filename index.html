@@ -170,6 +170,7 @@
   section { padding: 2.5rem 0; }
   h2 { font-size: 1.625rem; line-height: 1.2; margin: 0 0 1rem; letter-spacing: -.02em; font-weight: 700; }
   .changes { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0 3rem; }
+  .prose h3 { font-size: 1.0625rem; margin: 2rem 0 .5rem; }
   .changes h3 { font-size: 1.0625rem; margin: 0 0 .5rem; }
   ul, ol { margin: 0; padding-left: 1.25rem; }
   li { margin-bottom: .5rem; }
@@ -283,6 +284,7 @@
 
   <section class="prose">
     <h2>Install</h2>
+    <p>The extension isn't in the Chrome Web Store, so you install it by hand using Chrome's Developer mode. On a work laptop, IT may have turned Developer mode off. If Load unpacked is missing or greyed out, that's why, and only your IT team can change it.</p>
     <ol>
       <li><a href="https://github.com/raabsolutely/pip-no-icons-google-meet/releases/latest/download/pip-no-icons-google-meet.zip">Download the zip</a> and unzip it somewhere it can stay, such as your Documents folder. Chrome loads the extension from this folder, so don't delete it.</li>
       <li>Open <code>chrome://extensions</code> in Chrome.</li>
@@ -290,6 +292,8 @@
       <li>Click Load unpacked and choose the <code>pip-no-icons-google-meet</code> folder.</li>
     </ol>
     <p>If you use several Chrome profiles, install it in the one your Meet app opens with.</p>
+    <h3>Updates</h3>
+    <p>The extension doesn't update itself. When Google changes Meet, hidden parts can reappear until a new version is out. To update, download the latest zip, replace your old folder with the new one, and click the reload icon on the extension's card in <code>chrome://extensions</code>.</p>
   </section>
 
   <section class="prose">
@@ -308,13 +312,12 @@
       <li>Works in the Google Meet app (the one installed from Chrome) and in meet.google.com tabs.</li>
       <li>It only changes how the floating window looks. It reads no data and sends nothing anywhere.</li>
       <li>Chrome's own title bar belongs to the browser and stays.</li>
-      <li>When Google updates Meet, hidden parts can reappear. Download the latest zip, replace your folder, and click reload in <code>chrome://extensions</code>.</li>
-      <li>Company-managed Chrome may block Developer mode. If Load unpacked is missing, that's why.</li>
+      <li>It's open source under the MIT licence. Anyone can <a href="https://github.com/raabsolutely/pip-no-icons-google-meet/fork">fork it on GitHub</a>, change it, and share their own version.</li>
     </ul>
   </section>
 
   <footer>
-    Made by Marco Raab. <a href="https://github.com/raabsolutely/pip-no-icons-google-meet">Source and releases on GitHub</a>.
+    Made by Marco Raab. <a href="https://github.com/raabsolutely/pip-no-icons-google-meet">Source, releases, and licence on GitHub</a>.
   </footer>
 </div>
 

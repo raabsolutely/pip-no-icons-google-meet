@@ -15,6 +15,8 @@ Works in the Google Meet app (the one installed from Chrome) and in meet.google.
 
 ## Install
 
+The extension isn't in the Chrome Web Store, so you install it by hand using Chrome's Developer mode. On a work laptop, IT may have turned Developer mode off. If **Load unpacked** is missing or greyed out, that's why, and only your IT team can change it.
+
 1. Download `pip-no-icons-google-meet.zip` from the [latest release](../../releases/latest).
 2. Unzip it somewhere it can stay, for example your Documents folder. Chrome loads the extension from this folder, so don't delete it.
 3. Open `chrome://extensions` in Chrome.
@@ -32,11 +34,14 @@ If you use several Chrome profiles, install it in the profile your Meet app open
 
 ## Update
 
-Download the new zip, replace the old folder with the new one, then click the reload icon on the extension's card in `chrome://extensions`.
+The extension doesn't update itself. When Google changes Meet, hidden parts can reappear until a new version is out. To update, download the new zip, replace the old folder with the new one, then click the reload icon on the extension's card in `chrome://extensions`.
 
 ## Limits
 
 - Chrome's own title bar (meet.google.com and the window buttons) belongs to the browser and can't be removed.
 - The extension targets Meet's internal element IDs. When Google changes them, parts of the window will reappear until the extension is updated.
-- Company-managed Chrome may block Developer mode or unpacked extensions. If **Load unpacked** is missing or greyed out, that's the reason.
 - It only changes how the floating window looks. It reads no data and sends nothing anywhere.
+
+## Licence
+
+Open source under the [MIT licence](LICENSE). Fork it, change it, and share your own version.
